@@ -1,0 +1,54 @@
+[
+  {
+    "name": "Python",
+    "fileExtensions": ["py"],
+    "rules": [
+      { "name": "keywords", "pattern": "\\b(def|class|if|else|elif|for|while|import|from|return|try|except|finally|with|as|pass|break|continue|and|or|not|in|is|None|True|False)\\b", "color": "#CF8E6D" },
+      { "name": "strings", "pattern": "\"[^\"]*\"|'[^']*'", "color": "#6AAB73" },
+      { "name": "comments", "pattern": "#.*$", "color": "#7A7E85" },
+      { "name": "numbers", "pattern": "\\b\\d+\\b", "color": "#2AACB8" }
+    ]
+  },
+  {
+    "name": "Java",
+    "fileExtensions": ["java"],
+    "rules": [
+      { "name": "keywords", "pattern": "\\b(public|private|protected|class|interface|extends|implements|static|final|abstract|if|else|for|while|do|switch|case|default|return|import|package|try|catch|finally|throw|throws|new|this|super|void|int|String|boolean|double|float|long|char)\\b", "color": "#CF8E6D" },
+      { "name": "strings", "pattern": "\"[^\"]*\"", "color": "#6AAB73" },
+      { "name": "comments", "pattern": "//.*$|/\\*[\\s\\S]*?\\*/", "color": "#7A7E85" },
+      { "name": "numbers", "pattern": "\\b\\d+\\b", "color": "#2AACB8" }
+    ]
+  },
+  {
+    "name": "C",
+    "fileExtensions": ["c", "h"],
+    "rules": [
+      { "name": "keywords", "pattern": "\\b(int|char|float|double|if|else|for|while|do|switch|case|default|return|struct|typedef|enum|void|sizeof|include|define)\\b", "color": "#CF8E6D" },
+      { "name": "strings", "pattern": "\"[^\"]*\"|'[^']*'", "color": "#6AAB73" },
+      { "name": "comments", "pattern": "//.*$|/\\*[\\s\\S]*?\\*/", "color": "#7A7E85" },
+      { "name": "numbers", "pattern": "\\b\\d+\\b", "color": "#2AACB8" },
+      { "name": "preprocessor", "pattern": "#[a-zA-Z]+", "color": "#9876AA" }
+    ]
+  },
+  {
+    "name": "C++",
+    "fileExtensions": ["cpp", "cc", "cxx", "hpp", "hxx"],
+    "rules": [
+      { "name": "keywords", "pattern": "\\b(class|namespace|using|template|typename|public|private|protected|virtual|override|new|delete|this|operator|friend|inline|explicit|mutable|constexpr|nullptr|int|char|float|double|if|else|for|while|do|switch|case|default|return)\\b", "color": "#CF8E6D" },
+      { "name": "strings", "pattern": "\"[^\"]*\"|'[^']*'", "color": "#6AAB73" },
+      { "name": "comments", "pattern": "//.*$|/\\*[\\s\\S]*?\\*/", "color": "#7A7E85" },
+      { "name": "numbers", "pattern": "\\b\\d+\\b", "color": "#2AACB8" },
+      { "name": "preprocessor", "pattern": "#[a-zA-Z]+", "color": "#9876AA" }
+    ]
+  },
+  {
+    "name": "Kotlin",
+    "fileExtensions": ["kt", "kts"],
+    "rules": [
+      { "name": "keywords", "pattern": "\\b(class|fun|val|var|if|else|when|for|while|return|import|package|private|public|internal|abstract|final|open|override|data|object|companion|interface|enum|sealed|inline|suspend|lateinit|null|true|false|this|super|is|in|as)\\b", "color": "#CF8E6D" },
+      { "name": "strings", "pattern": "\"[^\"]*\"|'[^']*'", "color": "#6AAB73" },
+      { "name": "comments", "pattern": "//.*$|/\\*[\\s\\S]*?\\*/", "color": "#7A7E85" },
+      { "name": "numbers", "pattern": "\\b\\d+\\b", "color": "#2AACB8" }
+    ]
+  }
+]
